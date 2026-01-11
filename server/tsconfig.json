@@ -1,0 +1,25 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../dist/server",
+    "rootDir": "..",
+    "baseUrl": "..",
+    "paths": {
+      "@/*": ["src/*"],
+      "@server/*": ["server/*"],
+      "@types/*": ["src/types/*"]
+    }
+  },
+  "include": [
+    "./**/*",
+    "../src/types/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "../dist",
+    "../src/components",
+    "../src/hooks",
+    "../src/context",
+    "../src/utils"
+  ]
+}

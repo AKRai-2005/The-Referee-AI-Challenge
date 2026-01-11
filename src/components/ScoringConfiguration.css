@@ -1,0 +1,138 @@
+.scoring-configuration {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.scoring-configuration h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.scoring-configuration p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.weight-controls {
+  margin: 20px 0;
+}
+
+.weight-control {
+  margin-bottom: 20px;
+}
+
+.weight-control label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider-container input[type="range"] {
+  flex: 1;
+  height: 6px;
+  background: #ddd;
+  border-radius: 3px;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.slider-container input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.slider-container input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.weight-input {
+  width: 60px;
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.weight-input.error,
+input[type="range"].error {
+  border-color: #dc3545;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+}
+
+.weight-summary {
+  margin: 20px 0;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.sum-display {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.sum-display.valid {
+  color: #28a745;
+}
+
+.sum-display.warning {
+  color: #ffc107;
+}
+
+.sum-display.error {
+  color: #dc3545;
+}
+
+.auto-adjust-controls {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset-button {
+  padding: 8px 16px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.reset-button:hover {
+  background: #5a6268;
+}
+
+.reset-button:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
